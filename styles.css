@@ -1,0 +1,167 @@
+@media (max-width: 600px) {
+    section {
+        flex-direction: column;
+    }
+    aside.periodic-table{
+        align-self:center;
+    }
+
+    form {
+        flex-direction: column;
+    }
+    ul {
+        flex-direction: column;
+    }
+    p.desc {
+        font-size: 75%;
+    }
+}
+
+
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    box-shadow: 1px 1px;
+}
+
+section#formsection, form {
+    display: flex;
+    justify-content:space-evenly;
+    flex-direction: column;
+}
+
+ul{
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+}
+li{
+    border: 2px solid gray;
+}
+
+body{
+    background-image: linear-gradient(rgb(255, 209, 139), rgb(154, 208, 255));
+}
+
+.elementsection, #formsection {
+    display: flex;
+    justify-content:space-between;
+    border: 4px solid rgb(255, 170, 139);
+    background-image: radial-gradient(rgb(255, 209, 139), rgb(255, 131, 73));
+}
+
+.hoverbox {
+    flex-grow: 2;
+    flex-basis: 25%;
+    border: 2px solid;
+    display:block;
+}
+
+.mainelementsection {
+    display: flex;
+    justify-content:space-between;
+}
+p.desc {
+    flex-grow: 4;
+    border: 2px solid;
+}
+
+aside.hoverbox:not(:hover)  *{
+    display: none;
+}
+aside.hoverbox:not(:hover)  h4{
+    display: block;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    
+}
+aside.hoverbox:hover  h4{
+    display: none;
+}
+
+aside.periodic-table{
+    flex-basis: 10em;
+    flex-grow: 0;
+    flex-shrink: 0;
+    width: 10em;
+    height: 10em;
+    text-align: center;
+    border: 6px solid rgb(112, 141, 255);
+    border-radius: 7%;
+    transition: transform 0.5s ease, background-image 2s ease;
+    background-image: linear-gradient(rgb(184, 184, 255), rgb(105, 75, 255));
+}
+aside.periodic-table:hover{
+    transform: scale(1.05);
+    background-image: linear-gradient(rgb(216, 184, 255), rgb(180, 75, 255));
+}
+button {
+    transition: transform 0.5s ease, background-image 2s ease;
+    background-image: linear-gradient(rgb(184, 184, 255), rgb(105, 75, 255));
+    border: 3px solid rgb(180, 75, 255);
+    border-radius: 10px;
+}  
+button:hover {
+    
+    transform: scale(1.01) translateY(-2px);
+    background-image: linear-gradient(rgb(216, 184, 255), rgb(180, 75, 255));
+}
+
+
+aside.periodic-table h2{
+    font-size: 5em;
+    margin-bottom: 10%;
+}
+
+table {
+    width: 100%;
+}
+
+img {
+    width: 200px;
+    height: 200px;
+    box-shadow: 5px 5px 5px;
+    transition: transform 0.5s ease;
+    align-self: center;
+}
+img:hover {
+    transform: rotate(2deg) scale(1.05);
+}
+header {
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    background-image: linear-gradient(rgb(255, 209, 139), rgb(154, 208, 255))
+}
+
+#content{
+    margin-top: 60px;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+nav a {
+    color: black;
+    flex-grow: 2;
+}
+
+a {
+    text-decoration: none;
+}
+
+.hidden {
+    display: none;
+
+}
+
+#ninovbutton{
+    height: 100%;
+    font-size: large
+}

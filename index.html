@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <title>Elements</title>
+</head>
+<body>
+    <header>
+        <h1>Elements</h1>
+        <nav>
+            <a href="#lead">Lead</a>
+            <a href="#neo">Neodymium</a>
+            <a href="#og">Oganesson</a>
+        </nav>
+    </header>
+    <main id="content">
+        <section id="formsection">
+            <h1>What is your favorite element?</h1>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name">
+
+                <label for="elementname">Element Name:</label>
+                <input type="text" id="elementname" name="elementname">
+
+                <button id="submitfavorite" type="submit">Submit</button>
+            </form>
+        </section>
+        <section class="elementsection">
+            <section class="mainelementsection" id="lead">
+                <aside class="periodic-table">
+                    <h2>Pb</h2>
+                    <h3>Lead</h3>
+                    <p>82</p>
+                </aside>
+                <p class="desc">
+                    Lead is a toxic metal, mainly notable for its role in <a href="https://en.wikipedia.org/wiki/Decay_chain">decay chains</a>. Many notable radioactive isotopes (Uranium-238, for instance) will eventually decay into extremely stable Lead isotopes, given enough time.
+                    <br>
+                    That's not to say that said isotopes will never decay, just that, relative to what came before, they have long half-lives.
+                    <br>
+                    Lead's toxicity is also notable, as its use in the past in a variety of aspects of our lives (lead-based paint, leaded gasoline for two examples) made Lead Poisoning a sort of silent killer.
+                    <br>
+                    Worse, it lingers in the air for a while, attaching to soil and then to groundwater, and its most harrowing effects are those on the Nervous System. Not fun.
+                    
+                </p>
+            </section>
+            <aside class="hoverbox">
+                    <h4>Hover me!</h4>
+                    <ul>
+                        Here's a few symptoms:
+                        <li>Difficulties with memory or concentration</li>
+                        <li>Mood disorders</li>
+                        <li>Abdominal pain</li>
+                        <li>Premature Birth</li>
+                    </ul>
+                <!-- Empty, used for spacing-->
+            </aside>
+        </section>
+        <section class="elementsection">
+            <section class="mainelementsection" id="neo">
+                <aside class="periodic-table">
+                    <h2>Nd</h2>
+                    <h3>Neodymium</h3>
+                    <p>60</p>
+                </aside>
+                <p class="desc">
+                    Neodymium is a rare-earth metal most commonly known for its usage in Neodymium Magnets (hence the name).
+                    These magnets are the strongest permanent magnets available for purchase, making them extremely useful for applications like magnetic hard drives.
+                    <br>Rare-earths themselves are not necessarily rare, moreso difficult to extract due to only existing in compounds. All Lanthanides, wherein Neodymium is included, are usually lumped into the group.
+                </p>
+            </section>
+            <aside class="hoverbox">
+                <h4>Hover me!</h4>
+                <table>
+                        <tr>
+                            <th>Magnet Type</th>
+                            <th>Max Energy Product (MGOe)</th>
+                        </tr>
+                        <tr>
+                            <th>Neodymium</th>
+                            <td>35-52</td>
+                        </tr>
+                        <tr>
+                            <th>SmCo 26</th>
+                            <td>26</td>
+                        </tr>
+                        <tr>
+                            <th>Alnico 5/8</th>
+                            <td>5.4</td>
+                        </tr>
+                        <tr>
+                            <th>Ceramic</th>
+                            <td>3.4</td>
+                        </tr>
+                        <tr>
+                            <th>Flexible</th>
+                            <td>0.6-1.2</td>
+                        </tr>
+
+                </table>
+            </aside>
+        </section>
+        <section class="elementsection">
+            <section class="mainelementsection" id="og">
+                <aside class="periodic-table">
+                    <h2>Og</h2>
+                    <h3>Oganesson</h3>
+                    <p>118</p>
+                </aside>
+                <p class="desc">
+                    Oganesson is a noble gas, and also the (as of now) heaviest element currently synthesized by humans. As such, it does not exist in nature, and is extremely radioactive.
+                    It is part of a line of elements that were created for the sake of discovery rather than for any other practical purpose. Only one isotope was created, and only 5 atoms of it have ever been created.
+                    Its nature as a synthetic superheavy element makes it too unstable to study its physical effects, with the only created isotope having a half life of 0.7 milliseconds. It is theorized that it would be solid at room temperature, however.
+                    <br><strong>Element 119, with temporary name Ununennium, would theoretically be the next step up in terms of heaviness, with a single extra proton. However, its synthesis presents challenges that have yet to be overcome.</strong>
+                </p>
+                <button id="ninovbutton">But there's more to the story...</button>
+            </section>
+        </section>
+        <section id="ninovium" class="elementsection hidden">
+                <p>
+                    Oganesson, alongside Livermorium, is related to a significant past controversy within the scientific community, revolving around one Victor Ninov.
+                    <br>Ninov fraudulently claimed to have discovered the element alongside his team (who were none the wiser to the deception, to their eventual chagrin), but was later disproven by the University of California, Berkeley.
+                    <br>He utilized his knowledge of the data analysis program used for the experiments (GOOSY) to glean fraudulent results.
+                </p>
+                <img src="https://d2cbg94ubxgsnp.cloudfront.net/Pictures/480xAny/2/4/8/143248_Image_Ninov-Report--1-.jpg" alt="Ninov's supposed decay chain for element 118.">
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
