@@ -6,6 +6,7 @@
     border-radius: 10px;
     display:block;
 }
+
 @media (max-width: 900px) {
     section {
         flex-direction: column;
@@ -28,10 +29,17 @@
         width: 100%;
         text-align: center;
     }
+    #ni p.desc {
+        width: 50dvh;
+    }
 }
 
+@media (min-width: 900px) {
 
-
+    #ni p.desc {
+        width: 100dvh;
+    }
+}
 
 * {
     margin: 0px;
@@ -130,7 +138,7 @@ section.elementsection:hover{
     justify-content:space-evenly;
     align-items: center;
 }
-p.desc {
+aside + p.desc {
     width: 50dvh;
     box-shadow: rgba(185, 185, 255, 0.721) 1px 1px 2px 1px;
     text-shadow: rgba(79, 79, 91, 0.721) 1px 1px 2px;
@@ -138,6 +146,14 @@ p.desc {
     border-radius: 10px;
     padding: 4px;
     
+}
+
+#ni p.desc {
+    box-shadow: rgba(185, 185, 255, 0.721) 1px 1px 2px 1px;
+    text-shadow: rgba(79, 79, 91, 0.721) 1px 1px 2px;
+    margin: 10px;
+    border-radius: 10px;
+    padding: 4px;
 }
 aside.hoverbox  h4{
     display: block;
@@ -230,14 +246,4 @@ nav {
 #ni{
     flex-direction: column;
     align-items: center;
-}
-#og {
-    justify-content: space-between;
-}
-
-#ninovbutton{
-    height: 100%;
-    margin: 0px;
-    flex-basis: 11.5em;
-    font-size: large;
 }
